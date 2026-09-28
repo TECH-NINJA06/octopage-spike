@@ -1,3 +1,2 @@
 add count/1 1
-put item/1/000003 3
-add total 1
+put item/1/000004 4
