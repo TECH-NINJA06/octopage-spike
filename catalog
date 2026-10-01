@@ -1,0 +1,13 @@
+{
+  "format": "sqlite3",
+  "schema_version": 1,
+  "objects": [
+    {
+      "type": "table",
+      "name": "notes",
+      "tbl_name": "notes",
+      "rootpage": 2,
+      "sql": "CREATE TABLE notes (\n  id INTEGER PRIMARY KEY,\n  body TEXT NOT NULL\n)"
+    }
+  ]
+}
