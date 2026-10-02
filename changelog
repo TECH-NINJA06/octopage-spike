@@ -1,10 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790920288691,
-  "seed": "65c6a9fab8f5275c",
+  "now": 1790920298633,
+  "seed": "7177bcae2d615468",
   "statements": [
     {
-      "sql": "UPDATE notes\nSET done = 1\nWHERE id = 1;"
+      "sql": "DELETE FROM notes\nWHERE id = 2;"
     }
   ]
 }
