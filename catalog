@@ -1,6 +1,6 @@
 {
   "format": "sqlite3",
-  "schema_version": 1,
+  "schema_version": 2,
   "objects": [
     {
       "type": "table",
@@ -8,6 +8,13 @@
       "tbl_name": "notes",
       "rootpage": 2,
       "sql": "CREATE TABLE notes (\n  id INTEGER PRIMARY KEY,\n  body TEXT NOT NULL\n)"
+    },
+    {
+      "type": "table",
+      "name": "accounts",
+      "tbl_name": "accounts",
+      "rootpage": 3,
+      "sql": "CREATE TABLE accounts (\n  id INTEGER PRIMARY KEY,\n  name TEXT NOT NULL,\n  balance INTEGER NOT NULL\n)"
     }
   ]
 }

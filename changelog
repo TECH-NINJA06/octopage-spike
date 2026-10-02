@@ -1,13 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790865092687,
-  "seed": "604837800bb13792",
+  "now": 1790920037005,
+  "seed": "9b217a678de5bb84",
   "statements": [
     {
-      "sql": "CREATE TABLE notes (\n  id INTEGER PRIMARY KEY,\n  body TEXT NOT NULL\n);"
-    },
-    {
-      "sql": "INSERT INTO notes(body)\nVALUES ('OctoPage is working');"
+      "sql": "CREATE TABLE accounts (\n  id INTEGER PRIMARY KEY,\n  name TEXT NOT NULL,\n  balance INTEGER NOT NULL\n);"
     }
   ]
 }
