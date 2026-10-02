@@ -1,10 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790920220029,
-  "seed": "32dbb1bd86d0c362",
+  "now": 1790920288691,
+  "seed": "65c6a9fab8f5275c",
   "statements": [
     {
-      "sql": "INSERT INTO notes(title, body, score, done, created_at)\nVALUES\n  ('First note', 'OctoPage is working', 10.5, 0, datetime('now')),\n  ('Second note', 'Stored in GitHub', 20.25, 1, datetime('now'));"
+      "sql": "UPDATE notes\nSET done = 1\nWHERE id = 1;"
     }
   ]
 }
