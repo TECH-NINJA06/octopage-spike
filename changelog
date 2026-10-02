@@ -1,10 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790920634013,
-  "seed": "44ef2be8bdfd66a4",
+  "now": 1790920645894,
+  "seed": "0f6d364e9c689bf7",
   "statements": [
     {
-      "sql": "INSERT INTO notes(title, body)\nVALUES ('Before update', 'Original value');"
+      "sql": "UPDATE notes\nSET body = 'Updated value'\nWHERE title = 'Before update';"
     }
   ]
 }
