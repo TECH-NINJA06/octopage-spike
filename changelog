@@ -1,10 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790920067864,
-  "seed": "f0a1f80a6eaba65c",
+  "now": 1790920085918,
+  "seed": "d033294aac5138f6",
   "statements": [
     {
-      "sql": "UPDATE accounts\nSET balance = balance - 10\nWHERE id = 1;"
+      "sql": "UPDATE accounts\nSET balance = balance + 10\nWHERE id = 2;"
     }
   ]
 }
