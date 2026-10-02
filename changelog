@@ -1,7 +1,7 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790961514877,
-  "seed": "78be70f2944c99f2",
+  "now": 1790961559795,
+  "seed": "fe5536e9836aea79",
   "statements": [
     {
       "sql": "DROP TABLE IF EXISTS activity;"
