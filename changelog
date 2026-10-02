@@ -1,16 +1,16 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790961559795,
-  "seed": "fe5536e9836aea79",
+  "now": 1790961649570,
+  "seed": "25fe47a0445056c3",
   "statements": [
     {
-      "sql": "DROP TABLE IF EXISTS activity;"
+      "sql": "CREATE TABLE IF NOT EXISTS product_events (\n  event_id INTEGER PRIMARY KEY,\n  product TEXT NOT NULL,\n  feature TEXT NOT NULL,\n  event_type TEXT NOT NULL,\n  user_name TEXT NOT NULL,\n  duration_ms INTEGER NOT NULL,\n  success INTEGER NOT NULL,\n  created_at TEXT NOT NULL\n);"
     },
     {
-      "sql": "CREATE TABLE activity (event_id INTEGER PRIMARY KEY, repo TEXT NOT NULL, feature TEXT NOT NULL, actor TEXT NOT NULL, status TEXT NOT NULL, duration_ms INTEGER NOT NULL, created_at TEXT NOT NULL);"
+      "sql": "DELETE FROM product_events;"
     },
     {
-      "sql": "INSERT INTO activity VALUES (1, 'octopage-spike', 'SQL Console', 'TECH-NINJA06', 'success', 142, '2026-10-01T09:00:00Z'), (2, 'octopage-spike', 'GitHub Sync', 'TECH-NINJA06', 'success', 318, '2026-10-01T09:04:00Z'), (3, 'octopage-spike', 'Branches', 'TECH-NINJA06', 'success', 204, '2026-10-01T09:08:00Z'), (4, 'octopage-spike', 'History', 'TECH-NINJA06', 'success', 176, '2026-10-01T09:12:00Z'), (5, 'octopage-spike', 'SQL Console', 'TECH-NINJA06', 'success', 129, '2026-10-02T10:00:00Z'), (6, 'octopage-spike', 'GitHub Sync', 'TECH-NINJA06', 'success', 287, '2026-10-02T10:03:00Z'), (7, 'octopage-spike', 'Branches', 'TECH-NINJA06', 'failed', 512, '2026-10-02T10:06:00Z'), (8, 'octopage-spike', 'History', 'TECH-NINJA06', 'success', 161, '2026-10-02T10:10:00Z');"
+      "sql": "INSERT INTO product_events VALUES\n  (1, 'OctoPage', 'SQL Console', 'query', 'alice', 142, 1, '2026-10-01T09:00:00Z'),\n  (2, 'OctoPage', 'GitHub Sync', 'sync', 'bob', 318, 1, '2026-10-01T09:04:00Z'),\n  (3, 'OctoPage', 'Branches', 'create', 'alice', 204, 1, '2026-10-01T09:08:00Z'),\n  (4, 'OctoPage', 'History', 'browse', 'charlie', 176, 1, '2026-10-01T09:12:00Z'),\n  (5, 'OctoPage', 'SQL Console', 'query', 'diana', 129, 1, '2026-10-02T10:00:00Z'),\n  (6, 'OctoPage', 'GitHub Sync', 'sync', 'alice', 287, 1, '2026-10-02T10:03:00Z'),\n  (7, 'OctoPage', 'Branches', 'merge', 'bob', 512, 0, '2026-10-02T10:06:00Z'),\n  (8, 'OctoPage', 'History', 'time_travel', 'charlie', 161, 1, '2026-10-02T10:10:00Z'),\n  (9, 'OctoPage', 'API Keys', 'create', 'diana', 221, 1, '2026-10-02T10:14:00Z'),\n  (10, 'OctoPage', 'SQL Console', 'batch', 'alice', 188, 1, '2026-10-02T10:18:00Z'),\n  (11, 'OctoPage', 'GitHub Sync', 'sync', 'bob', 401, 0, '2026-10-02T10:22:00Z'),\n  (12, 'OctoPage', 'Branches', 'create', 'diana', 197, 1, '2026-10-02T10:26:00Z');"
     }
   ]
 }

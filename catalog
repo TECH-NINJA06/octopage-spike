@@ -1,6 +1,6 @@
 {
   "format": "sqlite3",
-  "schema_version": 3,
+  "schema_version": 4,
   "objects": [
     {
       "type": "table",
@@ -8,6 +8,13 @@
       "tbl_name": "activity",
       "rootpage": 2,
       "sql": "CREATE TABLE activity (event_id INTEGER PRIMARY KEY, repo TEXT NOT NULL, feature TEXT NOT NULL, actor TEXT NOT NULL, status TEXT NOT NULL, duration_ms INTEGER NOT NULL, created_at TEXT NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "product_events",
+      "tbl_name": "product_events",
+      "rootpage": 3,
+      "sql": "CREATE TABLE product_events (\n  event_id INTEGER PRIMARY KEY,\n  product TEXT NOT NULL,\n  feature TEXT NOT NULL,\n  event_type TEXT NOT NULL,\n  user_name TEXT NOT NULL,\n  duration_ms INTEGER NOT NULL,\n  success INTEGER NOT NULL,\n  created_at TEXT NOT NULL\n)"
     }
   ]
 }
