@@ -1,0 +1,13 @@
+{
+  "format": "sqlite3",
+  "schema_version": 1,
+  "objects": [
+    {
+      "type": "table",
+      "name": "activity",
+      "tbl_name": "activity",
+      "rootpage": 2,
+      "sql": "CREATE TABLE activity (event_id INTEGER PRIMARY KEY, repo TEXT NOT NULL, feature TEXT NOT NULL, actor TEXT NOT NULL, status TEXT NOT NULL, duration_ms INTEGER NOT NULL, created_at TEXT NOT NULL)"
+    }
+  ]
+}

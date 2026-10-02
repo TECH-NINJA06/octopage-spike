@@ -1,0 +1,16 @@
+{
+  "format": "octopage-changelog-1",
+  "now": 1790961514877,
+  "seed": "78be70f2944c99f2",
+  "statements": [
+    {
+      "sql": "DROP TABLE IF EXISTS activity;"
+    },
+    {
+      "sql": "CREATE TABLE activity (event_id INTEGER PRIMARY KEY, repo TEXT NOT NULL, feature TEXT NOT NULL, actor TEXT NOT NULL, status TEXT NOT NULL, duration_ms INTEGER NOT NULL, created_at TEXT NOT NULL);"
+    },
+    {
+      "sql": "INSERT INTO activity VALUES (1, 'octopage-spike', 'SQL Console', 'TECH-NINJA06', 'success', 142, '2026-10-01T09:00:00Z'), (2, 'octopage-spike', 'GitHub Sync', 'TECH-NINJA06', 'success', 318, '2026-10-01T09:04:00Z'), (3, 'octopage-spike', 'Branches', 'TECH-NINJA06', 'success', 204, '2026-10-01T09:08:00Z'), (4, 'octopage-spike', 'History', 'TECH-NINJA06', 'success', 176, '2026-10-01T09:12:00Z'), (5, 'octopage-spike', 'SQL Console', 'TECH-NINJA06', 'success', 129, '2026-10-02T10:00:00Z'), (6, 'octopage-spike', 'GitHub Sync', 'TECH-NINJA06', 'success', 287, '2026-10-02T10:03:00Z'), (7, 'octopage-spike', 'Branches', 'TECH-NINJA06', 'failed', 512, '2026-10-02T10:06:00Z'), (8, 'octopage-spike', 'History', 'TECH-NINJA06', 'success', 161, '2026-10-02T10:10:00Z');"
+    }
+  ]
+}
