@@ -1,6 +1,6 @@
 {
   "format": "sqlite3",
-  "schema_version": 4,
+  "schema_version": 5,
   "objects": [
     {
       "type": "table",
@@ -15,6 +15,13 @@
       "tbl_name": "notes",
       "rootpage": 2,
       "sql": "CREATE TABLE notes (\n  id INTEGER PRIMARY KEY,\n  title TEXT NOT NULL,\n  body TEXT,\n  score REAL,\n  done INTEGER NOT NULL DEFAULT 0,\n  created_at TEXT\n)"
+    },
+    {
+      "type": "table",
+      "name": "values_test",
+      "tbl_name": "values_test",
+      "rootpage": 4,
+      "sql": "CREATE TABLE values_test (\n  integer_value INTEGER,\n  real_value REAL,\n  text_value TEXT,\n  blob_value BLOB,\n  null_value,\n  boolean_value INTEGER\n)"
     }
   ]
 }

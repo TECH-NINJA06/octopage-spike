@@ -1,10 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790920298633,
-  "seed": "7177bcae2d615468",
+  "now": 1790920372576,
+  "seed": "6dfb08b5ac8c98de",
   "statements": [
     {
-      "sql": "DELETE FROM notes\nWHERE id = 2;"
+      "sql": "CREATE TABLE values_test (\n  integer_value INTEGER,\n  real_value REAL,\n  text_value TEXT,\n  blob_value BLOB,\n  null_value,\n  boolean_value INTEGER\n);"
     }
   ]
 }
