@@ -1,10 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790920037005,
-  "seed": "9b217a678de5bb84",
+  "now": 1790920052548,
+  "seed": "0d179455e2296965",
   "statements": [
     {
-      "sql": "CREATE TABLE accounts (\n  id INTEGER PRIMARY KEY,\n  name TEXT NOT NULL,\n  balance INTEGER NOT NULL\n);"
+      "sql": "INSERT INTO accounts VALUES\n  (1, 'Alice', 100),\n  (2, 'Bob', 50);"
     }
   ]
 }
