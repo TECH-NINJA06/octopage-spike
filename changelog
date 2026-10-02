@@ -1,10 +1,10 @@
 {
   "format": "octopage-changelog-1",
-  "now": 1790920462944,
-  "seed": "7e719f69755167fc",
+  "now": 1790920634013,
+  "seed": "44ef2be8bdfd66a4",
   "statements": [
     {
-      "sql": "INSERT INTO values_test\nVALUES (\n  9007199254740993,\n  3.14159,\n  'héllo ✓',\n  X'0001FF',\n  NULL,\n  TRUE\n);"
+      "sql": "INSERT INTO notes(title, body)\nVALUES ('Before update', 'Original value');"
     }
   ]
 }
